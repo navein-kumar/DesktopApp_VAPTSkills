@@ -1,0 +1,61 @@
+S.No,Category,Test Area,OWASP DA Reference,Test Status
+1,Information Gathering,Application Architecture Analysis (two-tier/three-tier),DA1-01,Yes
+2,Information Gathering,Technologies Identification (languages & frameworks),DA1-02,Yes
+3,Information Gathering,Network Communication Analysis,DA7-01,Yes
+4,Information Gathering,Application Process & Behavior Analysis,DA1-03/04,Yes
+5,Information Gathering,Entry Points Identification,DA1-05,Yes
+6,Information Gathering,Security Mechanism Analysis (auth & authz),DA2/DA5-01,Yes
+7,GUI Testing,Hidden Form Object & Disabled Functionalities,DA5-01/02,Yes
+8,GUI Testing,Masked Password Exposure,DA3-01,Yes
+9,GUI Testing,Sensitive Information in GUI,DA3-02,Yes
+10,GUI Testing,Access Control & Injection Vulnerabilities,DA1/DA5-01,Yes
+11,GUI Testing,GUI Control Bypass,DA5-03,Yes
+12,GUI Testing,Improper Error Handling,DA6-01,Yes
+13,GUI Testing,Weak Input Sanitization,DA1-06,Yes
+14,GUI Testing,Privilege Escalation,DA5-04,Yes
+15,GUI Testing,Payment Manipulation,DA5-05,Yes
+16,File Testing,File & Folder Permissions,DA6-02,Yes
+17,File Testing,Strong Naming & Code Signing Verification,DA8-01/02,Yes
+18,File Testing,Sensitive Data in File System & Config Files,DA3-03/04,Yes
+19,File Testing,Hardcoded Encryption Data,DA4-01,Yes
+20,File Testing,Clear Text Storage of Sensitive Data,DA3-05,Yes
+21,File Testing,Side-Channel Data Leakage,DA3-06,Yes
+22,File Testing,Unreliable Logging,DA10-01,Yes
+23,File Testing,Framework Backdooring,DA8-03,Yes
+24,File Testing,DLL Preloading/Hijacking,DA8-04,Yes
+25,File Testing,Race Condition Check,DA8-05,Yes
+26,File Testing,File & Content Replacement,DA8-06,Yes
+27,File Testing,Client-Side Protection Bypass,DA8-07,Yes
+28,File Testing,Exported Functions Analysis,DA8-08,Yes
+29,File Testing,Unauthenticated Exported Functions & Public Methods,DA2-01/02,Yes
+30,File Testing,Source Code Recovery (Decompile),DA8-09,Yes
+31,File Testing,Application Rebuild & Patch,DA8-10,Yes
+32,File Testing,Decryption & Deobfuscation,DA4-02,Yes
+33,File Testing,Lack of Obfuscation,DA8-11,Yes
+34,File Testing,Disassemble & Reassemble,DA8-12,Yes
+35,Registry Testing,Registry Key Read & Write Access,DA6-03/04,Yes
+36,Registry Testing,Sensitive Info in Registry,DA3-07,Yes
+37,Registry Testing,Registry Manipulation,DA6-05,Yes
+38,Registry Testing,Auth & Authz Bypass via Registry,DA2-03/DA5-06,Yes
+39,Network Testing,Sensitive Data in Transit,DA7-02,Yes
+40,Network Testing,Firewall Rules Bypass,DA6-06,Yes
+41,Network Testing,Network Traffic Manipulation,DA7-03,Yes
+42,Memory Testing,Sensitive Data in Memory,DA3-08,Yes
+43,Memory Testing,Memory Manipulation,DA8-13,Yes
+44,Memory Testing,Auth & Authz Bypass via Memory,DA2-04/DA5-07,Yes
+45,Memory Testing,Dump File Analysis,DA3-09,Yes
+46,Memory Testing,Process Replacement,DA8-14,Yes
+47,Memory Testing,Assembly Modification in Memory,DA8-15,Yes
+48,Memory Testing,Application Debugging,DA8-16,Yes
+49,Memory Testing,Dangerous Functions Identification,DA8-17,Yes
+50,Traffic Testing,Network Traffic Flow Analysis,DA7-04,Yes
+51,Traffic Testing,Sensitive Data in Transit,DA7-05,Yes
+52,Common Vulnerabilities,Decompilation & Reverse Engineering,DA8-18/19,Yes
+53,Common Vulnerabilities,OWASP Web Top 10 Testing,DA1-07,Yes
+54,Common Vulnerabilities,OWASP API Top 10 Testing,DA1-08,Yes
+55,Common Vulnerabilities,DLL Hijacking,DA8-20,Yes
+56,Common Vulnerabilities,Signature Verification,DA8-21,Yes
+57,Common Vulnerabilities,Binary Analysis,DA8-22,Yes
+58,Common Vulnerabilities,Business Logic Errors,DA5-08,Yes
+59,Common Vulnerabilities,TCP/UDP Attack Testing,DA7-06,Yes
+60,Common Vulnerabilities,Automated Vulnerability Scanning,DA9-01,Yes
